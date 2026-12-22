@@ -7,7 +7,7 @@ A blank KiCad project for a MOSAIC processor board: a 22 × 22 mm MicroMod proce
 ## What is already done
 
 - **Outline:** the MicroMod processor board outline, taken from SparkFun's own processor board files (`M.2-CARD-E-22` in the [MicroMod ESP32 Processor](https://github.com/sparkfun/MicroMod_ESP32_Processor) design): 22 × 22 mm, with the M.2 key E card edge and the M2.5 screw notch. The outline is part of J1's footprint, so it cannot drift away from the card edge.
-- **Thickness:** the board stackup is 0.80 mm (rule M2). Keep it at 0.80 mm when you order.
+- **Layers and thickness:** two copper layers, top and bottom (F.Cu and B.Cu), on one 0.71 mm FR4 core with 35 µm copper and solder mask on each face: 0.80 mm in all (rule M2). The card edge needs both faces, since the odd-numbered fingers are on the top and the even-numbered fingers on the bottom. If your board needs more routing room, you can change it to four layers in **Board Setup > Physical Stackup**, but keep the total at 0.80 mm (JLCPCB's 4-layer service offers 0.8 mm boards). Order it 0.80 mm thick either way.
 - **Card edge (J1):** all 67 gold fingers. Every pin has its SparkFun MicroMod processor pin name, so your board works in any MicroMod carrier (rules C2 and C3).
 - **Screw notch:** a 3.5 mm half-circle notch for the M2.5 screw, 22 mm from the card tip and 4 mm right of the centre line (seen from the top, fingers down), as on SparkFun's processors and the Main Board's processor slot. A grounded copper ring surrounds it on both faces, joined by three vias, so the screw and standoff ground the board.
 - **Power:** 3.3V (pads 2 and 74) and GND are wired, with power flags. On the board, pads 2 and 74 are joined on the bottom layer just above the fingers.
