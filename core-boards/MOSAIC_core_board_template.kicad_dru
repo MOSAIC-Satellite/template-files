@@ -1,0 +1,13 @@
+(version 1)
+
+# Rule B7: no parts within 4 mm of a corner hole center, on either face,
+# except the corner hole itself. The circles are the rule areas "B7 corner hole 1" to "4".
+(rule "B7 corner hole keep-out"
+	(constraint disallow footprint)
+	(condition "A.intersectsArea('B7 corner hole*') && A.Reference != 'H*'"))
+
+# Rule B7: no parts in the header bands (y = 0 to 7.5 mm and 81.5 to 89 mm,
+# x = 17 to 72 mm), on either face, except the stacking headers.
+(rule "B7 header band keep-out"
+	(constraint disallow footprint)
+	(condition "A.intersectsArea('B7 header band*') && A.Reference != 'J1' && A.Reference != 'J2' && A.Reference != 'J3'"))

@@ -4,11 +4,11 @@ Blank KiCad templates for making your own MOSAIC boards.
 
 Each folder holds a KiCad project for one kind of MOSAIC board, with nothing on it but what every board of that kind must have: the right outline, size, connectors, and mounting holes. Start from a template and add your own circuit, and your board will fit the MOSAIC stack, frame, and slots.
 
-> **Status:** the function board template is ready. The core board and processor board templates are still being made; their folders describe what they will contain.
+> **Status:** the core board and function board templates are ready. The processor board template is still being made; its folder describes what it will contain.
 
 | Folder | Kind of board | What the template gives you |
 | :----- | :------------ | :-------------------------- |
-| [`core-boards`](core-boards) | Core boards: the 89 × 89 mm boards that stack in the frame, such as the Main Board and Power Board | The shared core board outline (cut north-west corner, three rounded corners, cable channel notches), four plated M3 mounting holes, and the stacking headers already placed: header 1 (one 2 × 20) and header 2 (two 2 × 10), with every pin labelled |
+| [`core-boards`](core-boards) | Core boards: the 89 × 89 mm boards that stack in the frame, such as the Main Board and Power Board | The shared core board outline (cut north-west corner, three rounded corners, cable channel notches), four plated, grounded M3 mounting holes, the cut-corner stripe, and the stacking headers already placed: header 1 (one 2 × 20, assembled by JLCPCB) and header 2 (two 2 × 10, soldered by hand), with every pin labelled |
 | [`function-boards`](function-boards) | Function boards: 65 × 38 mm MicroMod function modules that add one feature, such as a radio or sensor | The function board outline at 0.80 mm thick, the M.2 edge connector with MicroMod function board pin names, the M2.5 mounting notches, power and ground already wired, and design rules for the card edge |
 | [`processor-boards`](processor-boards) | Processor boards: 22 × 22 mm MicroMod processor modules that hold the satellite's microcontroller | The processor board outline, the M.2 edge connector with MicroMod processor pin names, and the M2.5 mounting hole |
 
@@ -21,6 +21,7 @@ Each folder holds a KiCad project for one kind of MOSAIC board, with nothing on 
 5. Add your circuit to the schematic, then place and route it on the board. Do not move the outline, headers, edge connector, or mounting holes: they are what make the board fit MOSAIC.
 6. Before you order boards, check your design against the rules in the [MOSAIC Design Document](https://github.com/MOSAIC-Satellite/design-spec). In particular:
    - Function boards and processor boards must be ordered **0.80 mm thick**. Most manufacturers default to 1.6 mm, which does not fit the M.2 slot.
+   - Core boards are ordered 1.6 mm thick.
    - Run KiCad's electrical rules check (ERC) and design rules check (DRC), and fix or explain every error.
    - Put the Gerber, BOM, and component position files in a `production` folder.
 
