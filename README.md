@@ -4,13 +4,13 @@ Blank KiCad templates for making your own MOSAIC boards.
 
 Each folder holds a KiCad project for one kind of MOSAIC board, with nothing on it but what every board of that kind must have: the right outline, size, connectors, and mounting holes. Start from a template and add your own circuit, and your board will fit the MOSAIC stack, frame, and slots.
 
-> **Status:** the core board and function board templates are ready. The processor board template is still being made; its folder describes what it will contain.
+> **Status:** all three templates are ready.
 
 | Folder | Kind of board | What the template gives you |
 | :----- | :------------ | :-------------------------- |
 | [`core-boards`](core-boards) | Core boards: the 89 × 89 mm boards that stack in the frame, such as the Main Board and Power Board | The shared core board outline (cut north-west corner, three rounded corners, cable channel notches), four plated, grounded M3 mounting holes, the cut-corner stripe, and the stacking headers already placed: header 1 (one 2 × 20, assembled by JLCPCB) and header 2 (two 2 × 10, soldered by hand), with every pin labelled |
 | [`function-boards`](function-boards) | Function boards: 65 × 38 mm MicroMod function modules that add one feature, such as a radio or sensor | The function board outline at 0.80 mm thick, the M.2 edge connector with MicroMod function board pin names, the M2.5 mounting notches, power and ground already wired, and design rules for the card edge |
-| [`processor-boards`](processor-boards) | Processor boards: 22 × 22 mm MicroMod processor modules that hold the satellite's microcontroller | The processor board outline, the M.2 edge connector with MicroMod processor pin names, and the M2.5 mounting hole |
+| [`processor-boards`](processor-boards) | Processor boards: 22 × 22 mm MicroMod processor modules that hold the satellite's microcontroller | The processor board outline at 0.80 mm thick, from SparkFun's processor design files, the M.2 edge connector with MicroMod processor pin names, the grounded M2.5 screw notch, and power and ground already wired |
 
 ## How to use a template
 

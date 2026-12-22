@@ -1,0 +1,84 @@
+(footprint "OSHW_gear_4mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Open source hardware gear (logo without words), 4 mm tall, front silkscreen")
+	(tags "logo")
+	(property "Reference" "LOGO2"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "96d7a81c-ae44-41da-988f-d84068ebe159")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "OSHW_gear_4mm"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f5475aaa-9543-4992-baa7-cb29a9b1da5a")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f9d85bf6-4beb-47a0-a073-4e1bd15f2654")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "97dd5b85-1e7d-4755-baeb-14b24b4a94b5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr board_only exclude_from_pos_files exclude_from_bom)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_poly
+		(pts
+			(xy 0.3075 -1.975) (xy 0.4075 -1.415) (xy 0.4275 -1.385) (xy 0.8125 -1.225) (xy 0.8475 -1.22) (xy 1.3275 -1.55)
+			(xy 1.3625 -1.555) (xy 1.7725 -1.145) (xy 1.7675 -1.11) (xy 1.4475 -0.65) (xy 1.4425 -0.62) (xy 1.6125 -0.22)
+			(xy 1.6275 -0.2) (xy 1.6875 -0.18) (xy 2.1925 -0.09) (xy 2.2175 -0.07) (xy 2.2175 0.51) (xy 2.1925 0.53)
+			(xy 1.6625 0.625) (xy 1.6325 0.65) (xy 1.4675 1.055) (xy 1.4575 1.095) (xy 1.4675 1.12) (xy 1.7675 1.55)
+			(xy 1.7725 1.585) (xy 1.3625 1.995) (xy 1.3275 1.99) (xy 0.8925 1.69) (xy 0.8625 1.69) (xy 0.6675 1.795)
+			(xy 0.6475 1.795) (xy 0.6375 1.785) (xy 0.2425 0.83) (xy 0.2475 0.805) (xy 0.3825 0.715) (xy 0.4625 0.64)
+			(xy 0.517499 0.57) (xy 0.5675 0.48) (xy 0.6125 0.34) (xy 0.6225 0.255) (xy 0.6175 0.14) (xy 0.5975 0.045)
+			(xy 0.5525 -0.065) (xy 0.5025 -0.145) (xy 0.4475 -0.21) (xy 0.3875 -0.265) (xy 0.3325 -0.305) (xy 0.2475 -0.35)
+			(xy 0.1825 -0.375) (xy 0.0575 -0.4) (xy -0.0625 -0.4) (xy -0.1875 -0.375) (xy -0.2525 -0.35) (xy -0.3525 -0.295)
+			(xy -0.4325 -0.23) (xy -0.5075 -0.145) (xy -0.5725 -0.035) (xy -0.6025 0.045) (xy -0.6225 0.135)
+			(xy -0.6275 0.26) (xy -0.6125 0.365) (xy -0.5775 0.47) (xy -0.5325 0.555) (xy -0.4725 0.635) (xy -0.3875 0.715)
+			(xy -0.2525 0.805) (xy -0.2475 0.83) (xy -0.6425 1.785) (xy -0.6525 1.795) (xy -0.6725 1.795) (xy -0.8675 1.69)
+			(xy -0.8975 1.69) (xy -1.3425 1.995) (xy -1.3675 1.995) (xy -1.7775 1.585) (xy -1.7725 1.55) (xy -1.4675 1.11)
+			(xy -1.4675 1.07) (xy -1.6275 0.67) (xy -1.6575 0.63) (xy -2.1725 0.535) (xy -2.2175 0.52) (xy -2.2225 -0.07)
+			(xy -2.1975 -0.09) (xy -1.6675 -0.185) (xy -1.6275 -0.205) (xy -1.4575 -0.595) (xy -1.4475 -0.635)
+			(xy -1.7725 -1.11) (xy -1.7775 -1.145) (xy -1.3675 -1.555) (xy -1.3425 -1.555) (xy -0.8725 -1.23)
+			(xy -0.8325 -1.22) (xy -0.4625 -1.37) (xy -0.4225 -1.395) (xy -0.4125 -1.415) (xy -0.3125 -1.975)
+			(xy -0.2925 -2) (xy 0.2875 -2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "2f779911-a4ca-4347-bbe0-b3485ddaafb7")
+	)
+	(embedded_fonts no)
+)
