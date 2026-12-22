@@ -2,7 +2,7 @@
 
 A blank KiCad project for a MOSAIC function board: a 65 × 38 mm MicroMod function module that plugs into a function slot on the Main Board or Payload Board.
 
-![The function board template in the KiCad 3D viewer](images/function_board_template_3d.png)
+<img src="images/function_board_template_3d.png" alt="The function board template in the KiCad 3D viewer" width="400">
 
 ## What is already done
 
@@ -13,7 +13,9 @@ A blank KiCad project for a MOSAIC function board: a 65 × 38 mm MicroMod functi
 - **Ground:** a ground pour fills both faces. The GND fingers are tied into it, and three vias join the top and bottom mounting pads at each screw notch.
 - **Unused pins:** every other pin has a no-connect flag, so the empty template passes ERC.
 - **Design rules:** `MOSAIC_function_board_template.kicad_dru` allows the 0.15 mm spacing between the card edge pads and lets the fingers and mounting pads reach the board edge. The empty template passes DRC with no violations.
-- **Labels:** placeholder board name, version (v0.1), and license text on the top silkscreen, and a filled-in title block.
+- **Labels:** the board name ("Function Board Template"), version (v0.1), and license text on the top silkscreen, and a filled-in title block.
+- **Logos:** the MOSAIC and open source hardware logos on the top silkscreen near the card edge, and above the title block on the schematic. On the board they are footprints (`MOSAIC_logo_8mm`, `OSHW_logo_9mm`) in the project's footprint library, so you can move them.
+- **Font:** the board name and "MOSAIC" use Noto Sans ExtraBold. The font is embedded in the board file, so it looks the same on any computer.
 
 ## How to use it
 
