@@ -2,6 +2,8 @@
 
 A blank KiCad project for a MOSAIC function board: a 65 × 38 mm MicroMod function module that plugs into a function slot on the Main Board or Payload Board.
 
+![The function board template in the KiCad 3D viewer](images/function_board_template_3d.png)
+
 ## What is already done
 
 - **Outline:** the MicroMod function board outline, with the M.2 key E card edge and the two M2.5 screw notches.
