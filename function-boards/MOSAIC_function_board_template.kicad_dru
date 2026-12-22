@@ -1,0 +1,13 @@
+(version 1)
+
+# The M.2 card edge has a 0.5 mm pad pitch, so its pads are only 0.15 mm apart.
+# The MicroMod standard sets this; it is not a layout mistake.
+(rule "M.2 card edge pad spacing"
+	(condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('MOSAIC_function_board_footprints:M.2-CARD-E-22_FUNCTION_STANDARD') && B.memberOfFootprint('MOSAIC_function_board_footprints:M.2-CARD-E-22_FUNCTION_STANDARD')")
+	(constraint clearance (min 0.12mm)))
+
+# The gold fingers run to the card edge, and the mounting pads wrap the
+# screw notches, by design.
+(rule "M.2 card edge and mounting pads at the board edge"
+	(condition "(A.Type == 'Pad' && A.memberOfFootprint('MOSAIC_function_board_footprints:M.2-CARD-E-22_FUNCTION_STANDARD')) || (B.Type == 'Pad' && B.memberOfFootprint('MOSAIC_function_board_footprints:M.2-CARD-E-22_FUNCTION_STANDARD'))")
+	(constraint edge_clearance (min 0mm)))
